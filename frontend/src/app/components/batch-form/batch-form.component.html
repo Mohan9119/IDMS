@@ -1,0 +1,8 @@
+<h2>Create Batch</h2>
+<form [formGroup]="batchForm" (ngSubmit)="onSubmit()">
+  <div>
+    <label for="startDate">Start Date</label>
+    <input id="startDate" type="date" formControlName="startDate">
+  </div>
+  <button type="submit" [disabled]="!batchForm.valid">Create</button>
+</form>

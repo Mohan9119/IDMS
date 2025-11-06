@@ -1,0 +1,31 @@
+import { NgModule } from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { HttpClientModule } from '@angular/common/http';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+
+import { AppRoutingModule } from './app-routing.module';
+import { AppComponent } from './app.component';
+import { InternListComponent } from './components/intern-list/intern-list.component';
+import { InternFormComponent } from './components/intern-form/intern-form.component';
+import { BatchListComponent } from './components/batch-list/batch-list.component';
+import { BatchFormComponent } from './components/batch-form/batch-form.component';
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    InternListComponent,
+    InternFormComponent,
+    BatchListComponent,
+    BatchFormComponent
+  ],
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    HttpClientModule,
+    FormsModule,
+    ReactiveFormsModule
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }

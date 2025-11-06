@@ -1,0 +1,33 @@
+<h2>Add Intern</h2>
+<form [formGroup]="internForm" (ngSubmit)="onSubmit()">
+  <div>
+    <label for="name">Name</label>
+    <input id="name" formControlName="name">
+  </div>
+  <div>
+    <label for="email">Email</label>
+    <input id="email" formControlName="email">
+  </div>
+  <div>
+    <label for="mobileNumber">Mobile Number</label>
+    <input id="mobileNumber" formControlName="mobileNumber">
+  </div>
+  <div>
+    <label for="idCardType">ID Card Type</label>
+    <select id="idCardType" formControlName="idCardType">
+      <option value="Free">Free</option>
+      <option value="Premium">Premium</option>
+    </select>
+  </div>
+  <div>
+    <label for="dateOfJoining">Date of Joining</label>
+    <input id="dateOfJoining" type="date" formControlName="dateOfJoining">
+  </div>
+  <div>
+    <label for="batch">Batch</label>
+    <select id="batch" formControlName="batch">
+      <!-- Populate with batches -->
+    </select>
+  </div>
+  <button type="submit" [disabled]="!internForm.valid">Save</button>
+</form>

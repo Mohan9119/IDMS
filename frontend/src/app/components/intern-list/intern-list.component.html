@@ -1,0 +1,26 @@
+<h2>Interns</h2>
+<a routerLink="/interns/new">Add Intern</a>
+<table>
+  <thead>
+    <tr>
+      <th>Intern ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Mobile Number</th>
+      <th>Batch</th>
+      <th>ID Card Type</th>
+      <th>Date of Joining</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let intern of interns">
+      <td>{{ intern.internId }}</td>
+      <td>{{ intern.name }}</td>
+      <td>{{ intern.email }}</td>
+      <td>{{ intern.mobileNumber }}</td>
+      <td>{{ intern.batch?.id }}</td>
+      <td>{{ intern.idCardType }}</td>
+      <td>{{ intern.dateOfJoining | date }}</td>
+    </tr>
+  </tbody>
+</table>
